@@ -1,0 +1,13 @@
+{
+  "id": "poll_1",
+  "active": true,
+  "title": "Next Category Vote! 🗳️",
+  "subtitle": "Pick which category gets added in the next update ♡",
+  "options": [
+    "Nikke 🔫",
+    "Cosplay 🎀",
+    "League of Legends ⚔️",
+    "Pokémon ⚡",
+    "3D / SFM 🎬"
+  ]
+}
